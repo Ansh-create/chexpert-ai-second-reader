@@ -1,0 +1,6 @@
+Finding,Positive,Negative,Total,Positive_Rate_%,Negative_Rate_%,Imbalance_Ratio_(neg:pos),Recommended_pos_weight
+Cardiomegaly,27068,196580,223648,12.1,87.9,7.26,7.26
+Edema,65275,158373,223648,29.19,70.81,2.43,2.43
+Consolidation,14816,208832,223648,6.62,93.38,14.1,14.1
+Atelectasis,67195,156453,223648,30.04,69.96,2.33,2.33
+Pleural Effusion,86254,137394,223648,38.57,61.43,1.59,1.59

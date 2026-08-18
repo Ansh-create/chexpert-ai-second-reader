@@ -1,0 +1,16 @@
+Finding,Positive,Negative,Total,Positive_Rate_%,Negative_Rate_%,Imbalance_Ratio_(neg:pos),Recommended_pos_weight,Split
+Cardiomegaly,19184,138515,157699,12.16,87.84,7.22,7.22,Train
+Edema,46328,111371,157699,29.38,70.62,2.4,2.4,Train
+Consolidation,10589,147110,157699,6.71,93.29,13.89,13.89,Train
+Atelectasis,47307,110392,157699,30.0,70.0,2.33,2.33,Train
+Pleural Effusion,60808,96891,157699,38.56,61.44,1.59,1.59,Train
+Cardiomegaly,4057,29483,33540,12.1,87.9,7.27,7.27,Val
+Edema,9696,23844,33540,28.91,71.09,2.46,2.46,Val
+Consolidation,2174,31366,33540,6.48,93.52,14.43,14.43,Val
+Atelectasis,10064,23476,33540,30.01,69.99,2.33,2.33,Val
+Pleural Effusion,12949,20591,33540,38.61,61.39,1.59,1.59,Val
+Cardiomegaly,3827,28582,32409,11.81,88.19,7.47,7.47,Test
+Edema,9251,23158,32409,28.54,71.46,2.5,2.5,Test
+Consolidation,2053,30356,32409,6.33,93.67,14.79,14.79,Test
+Atelectasis,9824,22585,32409,30.31,69.69,2.3,2.3,Test
+Pleural Effusion,12497,19912,32409,38.56,61.44,1.59,1.59,Test

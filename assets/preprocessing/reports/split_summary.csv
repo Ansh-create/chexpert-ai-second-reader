@@ -1,0 +1,5 @@
+Split,Records,Patients,Percent
+Train,157699,45318,70.5%
+Validation,33540,9711,15.0%
+Test,32409,9711,14.5%
+Total,223648,64740,100.0%

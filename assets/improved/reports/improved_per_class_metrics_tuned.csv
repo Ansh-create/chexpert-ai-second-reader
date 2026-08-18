@@ -1,0 +1,6 @@
+Model,Finding,Threshold,AUROC,AP,Precision,Recall_Sensitivity,Specificity,F1,Positive_Rate_Test,N_Positive_Test,N_Test
+efficientnet_b0,Cardiomegaly,0.55,0.8561,0.5108,0.4577,0.587,0.9064,0.5144,0.1187,3276,27603
+efficientnet_b0,Edema,0.5,0.8478,0.7109,0.5722,0.8116,0.7206,0.6712,0.3153,8703,27603
+efficientnet_b0,Consolidation,0.6,0.719,0.1527,0.1725,0.2557,0.9147,0.206,0.065,1795,27603
+efficientnet_b0,Atelectasis,0.5,0.7012,0.4839,0.4339,0.7249,0.5658,0.5429,0.3146,8685,27603
+efficientnet_b0,Pleural Effusion,0.5,0.8705,0.8024,0.6941,0.8315,0.7542,0.7566,0.4014,11080,27603

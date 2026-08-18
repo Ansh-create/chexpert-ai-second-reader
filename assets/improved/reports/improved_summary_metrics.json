@@ -1,0 +1,43 @@
+{
+  "model": "efficientnet_b0",
+  "loss_type": "focal",
+  "focal_gamma": 2.0,
+  "use_pos_weight": true,
+  "use_tta": true,
+  "test_loss": 0.21347450120412012,
+  "fixed_threshold": 0.5,
+  "metrics_fixed_threshold": {
+    "macro_auroc": 0.7989,
+    "macro_ap": 0.5321,
+    "macro_f1": 0.5318,
+    "micro_f1": 0.5751,
+    "macro_precision": 0.4401,
+    "macro_recall": 0.7505,
+    "subset_accuracy": 0.238,
+    "hamming_loss": 0.2791
+  },
+  "metrics_tuned_threshold": {
+    "macro_auroc": 0.7989,
+    "macro_ap": 0.5321,
+    "macro_f1": 0.5382,
+    "micro_f1": 0.6198,
+    "macro_precision": 0.4661,
+    "macro_recall": 0.6421,
+    "subset_accuracy": 0.3049,
+    "hamming_loss": 0.2219
+  },
+  "tuned_thresholds": {
+    "Cardiomegaly": 0.55,
+    "Edema": 0.5,
+    "Consolidation": 0.6,
+    "Atelectasis": 0.5,
+    "Pleural Effusion": 0.5
+  },
+  "best_epoch": 5,
+  "best_val_auc": 0.7959054733918943,
+  "inference_ms_per_image": 34.70376491546631,
+  "inference_device": "cuda",
+  "model_size_mb": 15.603827476501465,
+  "n_params": 4013953,
+  "total_training_time_min": 71.43
+}

@@ -1,0 +1,18 @@
+{
+  "model": "densenet121",
+  "threshold": 0.5,
+  "test_loss": 0.8510076343112764,
+  "macro_auroc": 0.790007426999235,
+  "macro_ap": 0.5173,
+  "macro_f1": 0.5157313895281612,
+  "micro_f1": 0.5556173649896531,
+  "macro_precision": 0.43986018504788743,
+  "macro_recall": 0.7303569999523059,
+  "subset_accuracy": 0.2259899286309459,
+  "hamming_loss": 0.2894033257254646,
+  "best_epoch": 3,
+  "best_val_auc": 0.7849692697341452,
+  "inference_ms_per_image": 39.59486961364746,
+  "inference_device": "cuda",
+  "model_size_mb": 27.13461399078369
+}

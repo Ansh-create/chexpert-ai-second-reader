@@ -1,0 +1,48 @@
+{
+  "dataset_info": {
+    "total_samples": 223648,
+    "train_samples": 157699,
+    "val_samples": 33540,
+    "test_samples": 32409,
+    "selected_findings": [
+      "Cardiomegaly",
+      "Edema",
+      "Consolidation",
+      "Atelectasis",
+      "Pleural Effusion"
+    ],
+    "total_findings_analyzed": 14
+  },
+  "preprocessing": {
+    "image_size": 224,
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "frontal_images_only": true,
+    "grayscale_to_rgb": true,
+    "augmentation_train": true,
+    "augmentation_val": false,
+    "augmentation_test": false
+  },
+  "dataloader": {
+    "batch_size": 32,
+    "train_batches": 4216,
+    "val_batches": 898,
+    "test_batches": 863,
+    "num_workers": 0
+  },
+  "class_weights": {
+    "Cardiomegaly": 7.26,
+    "Edema": 2.43,
+    "Consolidation": 14.1,
+    "Atelectasis": 2.33,
+    "Pleural Effusion": 1.59
+  }
+}

@@ -1,0 +1,6 @@
+Finding,improved_AUROC,improved_Precision,improved_Recall_Sensitivity,improved_F1,baseline_AUROC,baseline_Precision,baseline_Recall_Sensitivity,baseline_F1
+Cardiomegaly,0.8561,0.4577,0.587,0.5144,0.8468,0.3299,0.7387,0.4561
+Edema,0.8478,0.5722,0.8116,0.6712,0.8357,0.6469,0.6337,0.6402
+Consolidation,0.719,0.1725,0.2557,0.206,0.709,0.1098,0.6819,0.1892
+Atelectasis,0.7012,0.4339,0.7249,0.5429,0.6938,0.4156,0.7888,0.5444
+Pleural Effusion,0.8705,0.6941,0.8315,0.7566,0.8648,0.697,0.8087,0.7487

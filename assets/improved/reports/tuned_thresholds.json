@@ -1,0 +1,10 @@
+{
+  "fixed_threshold": 0.5,
+  "tuned_thresholds": {
+    "Cardiomegaly": 0.55,
+    "Edema": 0.5,
+    "Consolidation": 0.6,
+    "Atelectasis": 0.5,
+    "Pleural Effusion": 0.5
+  }
+}

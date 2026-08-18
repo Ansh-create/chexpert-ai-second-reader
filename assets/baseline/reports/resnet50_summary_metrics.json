@@ -1,0 +1,18 @@
+{
+  "model": "resnet50",
+  "threshold": 0.5,
+  "test_loss": 0.8463404726706583,
+  "macro_auroc": 0.7899811361237628,
+  "macro_ap": 0.5201399999999999,
+  "macro_f1": 0.5266693883468235,
+  "micro_f1": 0.5854894920266132,
+  "macro_precision": 0.4420159265667783,
+  "macro_recall": 0.6937392070010349,
+  "subset_accuracy": 0.26605803716987286,
+  "hamming_loss": 0.25595044016954677,
+  "best_epoch": 3,
+  "best_val_auc": 0.7871302417646671,
+  "inference_ms_per_image": 18.87002468109131,
+  "inference_device": "cuda",
+  "model_size_mb": 90.02241230010986
+}

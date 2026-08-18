@@ -1,0 +1,6 @@
+Finding,Case Type,Ground Truth,Probability,Fixed Prediction,Tuned Threshold,Tuned Prediction,Path
+Pleural Effusion,TP,1,0.9133284091949463,1,0.5,1,train/patient01847/study2/view1_frontal.jpg
+Cardiomegaly,TP,1,0.888677179813385,1,0.55,1,train/patient20077/study3/view1_frontal.jpg
+Consolidation,FN,1,0.5989103317260742,1,0.6,0,train/patient45692/study4/view1_frontal.jpg
+Edema,FP,0,0.8249849677085876,1,0.5,1,train/patient42821/study4/view1_frontal.jpg
+Atelectasis,TN,0,0.1316547989845276,0,0.5,0,train/patient22922/study1/view1_frontal.jpg
